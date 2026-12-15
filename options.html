@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<title>x-reader 设置</title>
+<link rel="stylesheet" href="sidepanel.css">
+<h1>x-reader 设置</h1>
+<form>
+  <label>GitHub 用户名<input id="owner" required placeholder="your-username" pattern="[a-zA-Z0-9-]+"></label>
+  <label>仓库名<input id="repo" required placeholder="your-private-repo" pattern="[a-zA-Z0-9_.-]+"></label>
+  <label>Fine-grained token<input type="password" id="token" autocomplete="off" required></label>
+  <button>保存设置</button>
+</form>
+<p role="status"></p>
+<script type="module" src="options.js"></script></html>

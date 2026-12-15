@@ -1,0 +1,14 @@
+* { box-sizing: border-box }
+body { max-width: 480px; margin: auto; padding: 20px; font: 15px/1.6 system-ui; color: #172b38 }
+header { display: flex; justify-content: space-between; align-items: center }
+h1 { font-size: 22px }
+label { display: block; margin: 18px 0 }
+input, button { font: inherit; padding: 10px; border-radius: 10px }
+input { width: 100%; margin-top: 6px; border: 1px solid #9baeba }
+section { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+button { cursor: pointer; color: white; background: #126457; border: none }
+button:hover { background: #0a483f }
+button:disabled { opacity: .55; cursor: wait }
+#settings { background: #edf4f6; color: #20445a; padding: 5px 12px }
+p { overflow-wrap: anywhere }
+.error { color: #a1271a }

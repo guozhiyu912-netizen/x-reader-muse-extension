@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "x-reader",
+  "version": "1.0.0",
+  "description": "一键将 X 帖子和文章收藏到 GitHub。",
+  "permissions": [
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://api.github.com/*"
+  ],
+  "action": {
+    "default_title": "打开 x-reader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
